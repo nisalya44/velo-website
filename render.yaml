@@ -1,0 +1,17 @@
+# One-click deploy on Render (https://render.com): New > Blueprint > pick this repo.
+# The server serves the website too, so you get ONE address that does everything. Leave js/config.js empty.
+services:
+  - type: web
+    name: velo-downloader
+    runtime: docker
+    plan: free
+    healthCheckPath: /api/health
+    envVars:
+      - key: TRUST_PROXY
+        value: "1"
+      - key: MAX_FILE_MB          # the free plan has little memory and disk
+        value: "300"
+      - key: MAX_JOBS
+        value: "2"
+      - key: MAX_JOBS_PER_IP
+        value: "1"

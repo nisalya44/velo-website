@@ -1,0 +1,43 @@
+{
+  "name": "VELO online downloader",
+  "short_name": "VELO",
+  "description": "Paste a link and save videos, music and pictures.",
+  "start_url": "downloader.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#121120",
+  "theme_color": "#3B3486",
+  "icons": [
+    {
+      "src": "assets/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "assets/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    },
+    {
+      "src": "assets/icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "share_target": {
+    "action": "downloader.html",
+    "method": "GET",
+    "params": {
+      "url": "url",
+      "text": "text",
+      "title": "title"
+    }
+  },
+  "shortcuts": [
+    {
+      "name": "Paste a link",
+      "url": "downloader.html"
+    }
+  ]
+}

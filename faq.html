@@ -1,0 +1,162 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>FAQ – VELO</title>
+<meta name="description" content="Answers about VELO: supported Windows versions, what it can detect, quality and format options, playlists, scheduling, privacy and responsible use.">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#F6F5FB" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#121120" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="assets/favicon-32.png" type="image/png" sizes="32x32">
+<link rel="icon" href="assets/favicon.ico" sizes="any">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<script>try{var t=localStorage.getItem('velo-theme');if(t==='dark'||t==='light'){document.documentElement.setAttribute('data-theme',t)}}catch(e){}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@500;600;700&display=swap">
+<link rel="stylesheet" href="css/style.css">
+<script src="js/main.js" defer></script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+
+<header class="site-header">
+<div class="container header-inner">
+<a class="brand" href="index.html" aria-label="VELO home"><img src="assets/logo.png" alt="" width="36" height="36"><span>VELO</span></a>
+<nav class="nav" id="site-nav" aria-label="Main">
+<a href="index.html">Home</a>
+<a href="downloader.html">Paste a link</a>
+<a href="features.html">Features</a>
+<a href="how-it-works.html">How it works</a>
+<a href="compare.html">App vs website</a>
+<a href="download.html">Download</a>
+<a href="faq.html" aria-current="page">FAQ</a>
+<a href="changelog.html">Changelog</a>
+</nav>
+<div class="header-actions">
+<button class="icon-btn" type="button" data-theme-toggle aria-pressed="false" aria-label="Switch to dark theme">
+<svg class="icon-moon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg>
+<svg class="icon-sun" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 3v2M12 19v2M3 12h2M19 12h2M5.6 5.6L7 7M17 17l1.4 1.4M5.6 18.4L7 17M17 7l1.4-1.4"/></svg>
+</button>
+<a class="btn btn-primary btn-sm" href="https://github.com/nisalya44/VELO_Downloader/releases/download/v0.1.0/VELO-Setup-0.1.0.exe">Get VELO</a>
+<button class="icon-btn nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Open menu">
+<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+</button>
+</div>
+</div>
+</header>
+
+<main id="main">
+
+<section class="page-head">
+<div class="container">
+<div class="stack">
+<p class="eyebrow">FAQ</p>
+<h1 class="h1" style="font-size:clamp(38px,5vw,68px)">Questions, answered</h1>
+<p class="lede">Short answers about VELO 0.1.0. If yours is missing, tell us on the issues page.</p>
+</div>
+</div>
+</section>
+
+<section class="section" style="padding-top:24px">
+<div class="container" style="max-width:860px">
+
+<div class="faq-group">
+<h2 class="h3">Getting started</h2>
+<div class="faq">
+<details open><summary>What is VELO?</summary><div class="answer"><p>VELO is a web browser with a built-in download manager for Windows. It detects the videos, audio and pictures on a page and lets you save them in the quality and format you choose.</p></div></details>
+<details><summary>Which systems does it run on?</summary><div class="answer"><p>Version 0.1.0 is for 64-bit Windows 10 and Windows 11. There is no version for other systems yet.</p></div></details>
+<details><summary>Do I need internet to install it?</summary><div class="answer"><p>Yes. The small setup file downloads the VELO package while it installs, so the computer must be online during setup.</p></div></details>
+<details><summary>How do I install it?</summary><div class="answer"><p>Download <span class="mono">VELO-Setup-0.1.0.exe</span>, double-click it, accept the license, choose a folder and press Install. Leave “Launch VELO Now” ticked to open VELO when setup finishes. See the <a href="download.html">download page</a> for details.</p></div></details>
+</div>
+</div>
+
+<div class="faq-group">
+<h2 class="h3">Using VELO</h2>
+<div class="faq">
+<details><summary>What can VELO detect?</summary><div class="answer"><p>Videos, audio and images on the page you have open. Detection runs as you browse.</p></div></details>
+<details><summary>Can I choose the quality and format?</summary><div class="answer"><p>Yes. You choose quality and format for each save. You can also save captions as an SRT file and keep the cover picture.</p></div></details>
+<details><summary>Can I download part of a playlist?</summary><div class="answer"><p>Yes. The playlist picker lets you tick the items you want and skip the others.</p></div></details>
+<details><summary>What if a download fails or I want to stop it?</summary><div class="answer"><p>Use the download manager. You can pause and resume a download, retry a failed one, and delete unfinished downloads. Filters and search help you find items in a long list.</p></div></details>
+<details><summary>Can downloads start at night?</summary><div class="answer"><p>Yes. VELO has a download schedule and lets you set a start time for each download.</p></div></details>
+<details><summary>Does VELO have private browsing?</summary><div class="answer"><p>Yes. Besides tabs and extra windows there is a private Incognito window.</p></div></details>
+<details><summary>Can I download without installing VELO?</summary><div class="answer"><p>Yes, for a single link. Open <a href="downloader.html">Paste a link</a>, paste the address of a video, song or picture, and choose a quality. It cannot take whole playlists, add captions or schedule downloads. The app can.</p></div></details>
+<details><summary>Why did the online downloader say it cannot save my link?</summary><div class="answer"><p>Usually because the media is private, needs a login, is DRM-protected, is a live stream, or is bigger than the online limit. Some sites also block online tools. VELO never bypasses DRM, paywalls or logins. Try the same link in the app, which opens the page like a normal browser.</p></div></details>
+<details><summary>Can I paste a link instead of browsing?</summary><div class="answer"><p>Yes. Paste a video link into the home tab search box, or into the “Download from a link” box on the Downloads page, press Check link, then choose a quality. <a href="how-it-works.html#paste-link">See the steps</a>.</p></div></details>
+<details><summary>Why does an item say “Not verified”?</summary><div class="answer"><p>VELO could not confirm that item, for example a streaming manifest or a video the browser plays by itself. Press “Scan this page again”. For a film or an episode, start playing it, wait a few seconds, then scan again so VELO can see the real video and not just a trailer.</p></div></details>
+<details><summary>Does VELO get around DRM or paywalls?</summary><div class="answer"><p>No. VELO never bypasses DRM, paywalls or login restrictions. Protected or members-only content cannot be saved.</p></div></details>
+<details><summary>Do scheduled downloads run when VELO is closed?</summary><div class="answer"><p>No. VELO must be open, and the computer awake, for downloads to run. Downloads you paused yourself stay paused.</p></div></details>
+<details><summary>Is there a user guide?</summary><div class="answer"><p>VELO shows a welcome window the first time you start it, and a full feature guide is available as a PDF.</p></div></details>
+</div>
+</div>
+
+<div class="faq-group">
+<h2 class="h3">Accounts and privacy</h2>
+<div class="faq">
+<details><summary>Do I need to sign in?</summary><div class="answer"><p>No. Google sign-in is optional, and VELO works without it.</p></div></details>
+<details><summary>Where are history and settings?</summary><div class="answer"><p>VELO has a History area and a Settings area inside the app. Use Incognito for browsing you do not want kept in history.</p></div></details>
+</div>
+</div>
+
+<div class="faq-group">
+<h2 class="h3">Responsible use</h2>
+<div class="faq">
+<details><summary>Can I save anything I find?</summary><div class="answer"><p>VELO can detect media, but that does not mean you have the right to keep it. Save only media you own or have permission to download, and follow the terms of the sites you visit and the laws where you live.</p></div></details>
+</div>
+</div>
+
+<div class="faq-group">
+<h2 class="h3">Help</h2>
+<div class="faq">
+<details><summary>Setup stopped part way. What now?</summary><div class="answer"><p>Check that the computer is online and run the setup again. If it still fails, open the <a href="https://github.com/nisalya44/VELO_Downloader/releases/tag/v0.1.0" target="_blank" rel="noopener">release page</a> and make sure you downloaded <span class="mono">VELO-Setup-0.1.0.exe</span>.</p></div></details>
+<details><summary>Where do I find older or newer versions?</summary><div class="answer"><p>Every release is listed on the <a href="https://github.com/nisalya44/VELO_Downloader/releases" target="_blank" rel="noopener">releases page</a>, and the <a href="changelog.html">changelog</a> summarises what each one includes.</p></div></details>
+</div>
+</div>
+
+</div>
+</section>
+
+<section class="section band">
+<div class="container">
+<div class="split">
+<div class="stack">
+<h2 class="h2">Still deciding?</h2>
+<p class="lede">Compare VELO with a downloader website, or just try it.</p>
+</div>
+<div class="btn-row">
+<a class="btn btn-band" href="https://github.com/nisalya44/VELO_Downloader/releases/download/v0.1.0/VELO-Setup-0.1.0.exe">Download for Windows</a>
+<a class="btn btn-ghost-band" href="compare.html">App vs website</a>
+</div>
+</div>
+</div>
+</section>
+
+</main>
+
+<footer class="site-footer">
+<div class="container footer-grid">
+<div>
+<a class="brand" href="index.html"><img src="assets/logo.png" alt="" width="36" height="36"><span>VELO</span></a>
+<p>A web browser with a built-in download manager, for Windows 10 and 11 and for Android.</p>
+</div>
+<div>
+<h4>Product</h4>
+<ul><li><a href="downloader.html">Paste a link</a></li><li><a href="features.html">Features</a></li><li><a href="how-it-works.html">How it works</a></li><li><a href="compare.html">App vs website</a></li><li><a href="how-it-works.html#paste-link">Download from a link</a></li></ul>
+</div>
+<div>
+<h4>Get VELO</h4>
+<ul><li><a href="download.html">Download for Windows</a></li><li><a href="download.html#android">Download for Android</a></li><li><a href="changelog.html">Changelog</a></li><li><a href="https://github.com/nisalya44/VELO_Downloader/releases" target="_blank" rel="noopener">All releases</a></li></ul>
+</div>
+<div>
+<h4>Help</h4>
+<ul><li><a href="faq.html">FAQ</a></li><li><a href="https://github.com/nisalya44/VELO_Downloader/releases/tag/v0.1.0" target="_blank" rel="noopener">Release page</a></li></ul>
+</div>
+</div>
+<div class="container footer-base">
+<span>© 2026 VELO · Version 0.1.0 for Windows 10 and 11 (64-bit)</span>
+<span>Save only media you own or have permission to download.</span>
+</div>
+</footer>
+</body>
+</html>

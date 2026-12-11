@@ -1,0 +1,250 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Features – VELO</title>
+<meta name="description" content="Everything in VELO 0.1.0: video, audio and image detection, quality and format options, SRT captions, a playlist picker, a download manager and scheduling.">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#F6F5FB" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#121120" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="assets/favicon-32.png" type="image/png" sizes="32x32">
+<link rel="icon" href="assets/favicon.ico" sizes="any">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<script>try{var t=localStorage.getItem('velo-theme');if(t==='dark'||t==='light'){document.documentElement.setAttribute('data-theme',t)}}catch(e){}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@500;600;700&display=swap">
+<link rel="stylesheet" href="css/style.css">
+<script src="js/main.js" defer></script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+
+<header class="site-header">
+<div class="container header-inner">
+<a class="brand" href="index.html" aria-label="VELO home"><img src="assets/logo.png" alt="" width="36" height="36"><span>VELO</span></a>
+<nav class="nav" id="site-nav" aria-label="Main">
+<a href="index.html">Home</a>
+<a href="downloader.html">Paste a link</a>
+<a href="features.html" aria-current="page">Features</a>
+<a href="how-it-works.html">How it works</a>
+<a href="compare.html">App vs website</a>
+<a href="download.html">Download</a>
+<a href="faq.html">FAQ</a>
+<a href="changelog.html">Changelog</a>
+</nav>
+<div class="header-actions">
+<button class="icon-btn" type="button" data-theme-toggle aria-pressed="false" aria-label="Switch to dark theme">
+<svg class="icon-moon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg>
+<svg class="icon-sun" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 3v2M12 19v2M3 12h2M19 12h2M5.6 5.6L7 7M17 17l1.4 1.4M5.6 18.4L7 17M17 7l1.4-1.4"/></svg>
+</button>
+<a class="btn btn-primary btn-sm" href="https://github.com/nisalya44/VELO_Downloader/releases/download/v0.1.0/VELO-Setup-0.1.0.exe">Get VELO</a>
+<button class="icon-btn nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Open menu">
+<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+</button>
+</div>
+</div>
+</header>
+
+<main id="main">
+
+<section class="page-head">
+<div class="container">
+<div class="stack">
+<p class="eyebrow">Features · Version 0.1.0</p>
+<h1 class="h1" style="font-size:clamp(38px,5vw,68px)">Everything VELO does today</h1>
+<p class="lede">A browser, a media detector and a download manager in one Windows app. This is the full list for the first release.</p>
+</div>
+</div>
+</section>
+
+<div class="subnav">
+<div class="container">
+<nav class="pills" aria-label="On this page">
+<a class="pill" href="#detect">Detection</a>
+<a class="pill" href="#options">Save options</a>
+<a class="pill" href="#playlists">Playlists</a>
+<a class="pill" href="#manager">Download manager</a>
+<a class="pill" href="#schedule">Scheduling</a>
+<a class="pill" href="#browser">Browser</a>
+<a class="pill" href="#extras">Extras</a>
+</nav>
+</div>
+</div>
+
+<section class="section">
+<div class="container">
+
+<div class="split" id="detect">
+<div class="stack">
+<p class="eyebrow">Detection</p>
+<h2 class="h2">It finds what the page offers</h2>
+<p class="lede">VELO watches the page you have open and lists the media it can save, so you never need to dig for a link.</p>
+<ul class="checks">
+<li><strong>Video detection</strong> for clips and recordings on the page</li>
+<li><strong>Audio detection</strong> for sound tracks you can save on their own</li>
+<li><strong>Image detection</strong> for pictures, including a cover picture</li>
+<li>Everything found appears in the <strong>Media detection</strong> panel, with a count of items found</li>
+<li><strong>Scan this page again</strong> when a page loads its media late</li>
+<li>Items VELO could not confirm are labelled <strong>Not verified</strong></li>
+</ul>
+</div>
+<div class="shot">
+<img src="assets/img/velo-detect.webp" width="1600" height="945" loading="lazy" alt="VELO open on a video page. The Media detection panel on the right lists 9 items found, with quality and caption options for the selected video.">
+<p class="caption">VELO detecting media on a video page. Click or tap to enlarge.</p>
+</div>
+</div>
+
+<div class="split reverse" id="options">
+<div class="stack">
+<p class="eyebrow">Save options</p>
+<h2 class="h2">Quality, format, captions, cover</h2>
+<p class="lede">Decide how a file is saved before it downloads, not after.</p>
+<ul class="checks">
+<li>Pick the <strong>quality</strong> from a menu, from the best available downwards, with the approximate file size shown</li>
+<li>Pick the <strong>format</strong>, for example MP4 for video or M4A for audio only</li>
+<li>Tick the <strong>caption</strong> languages you want and save them as SRT files beside the video or audio</li>
+<li>Merge the <strong>thumbnail</strong> into the file as its cover picture</li>
+</ul>
+</div>
+<div class="shot">
+<img src="assets/img/velo-detect-panel.webp" width="454" height="976" loading="lazy" data-tall alt="The Media detection panel showing the video title, a quality menu set to best available and a list of caption languages.">
+<p class="caption">Quality and caption choices for the video that was found.</p>
+</div>
+</div>
+
+<div class="split" id="playlists">
+<div class="stack">
+<p class="eyebrow">Playlists</p>
+<h2 class="h2">Take only what you want</h2>
+<p class="lede">The playlist picker shows every item in a playlist so you can choose.</p>
+<ul class="checks">
+<li>Every track or video is listed with its length and a tick box</li>
+<li><strong>Select all</strong> or <strong>Deselect all</strong> in one click, with a running count such as “85 of 85 tracks selected”</li>
+<li><strong>Download whole playlist</strong> saves your selection together</li>
+</ul>
+</div>
+<div class="shot">
+<img src="assets/img/velo-playlist.webp" width="1600" height="948" loading="lazy" alt="VELO on a music playlist page. The Audio detection panel lists 85 ticked tracks, an audio format menu and a button to download the whole playlist.">
+<p class="caption">Audio detection reading a playlist of 85 tracks. Click or tap to enlarge.</p>
+</div>
+</div>
+
+<div class="split reverse" id="manager">
+<div class="stack">
+<p class="eyebrow">Download manager</p>
+<h2 class="h2">One list for every download</h2>
+<p class="lede">Downloads from all tabs and windows are collected in the manager, with controls for each one.</p>
+<ul class="checks">
+<li><strong>Pause</strong> and <strong>resume</strong> a download whenever you like</li>
+<li><strong>Retry</strong> one that failed</li>
+<li><strong>Delete</strong> unfinished downloads you no longer want</li>
+<li><strong>Filters</strong> and <strong>search</strong> for long lists</li>
+<li><strong>Pause all</strong>, <strong>Continue all</strong>, <strong>Restart all</strong>, <strong>Delete unfinished</strong> and <strong>Delete all</strong> act on the whole list at once</li>
+<li>Counters for active, queued, completed and failed downloads</li>
+<li>Paste a video link into <strong>Download from a link</strong> and press Check link</li>
+</ul>
+</div>
+<div class="shot">
+<img src="assets/img/velo-downloads.webp" width="1600" height="950" loading="lazy" alt="The Downloads page with a link box, a daily download schedule, counters for active, queued, completed and failed downloads, filters and bulk actions.">
+<p class="caption">The Downloads page. Click or tap to enlarge.</p>
+</div>
+</div>
+
+<div class="split" id="schedule">
+<div class="stack">
+<p class="eyebrow">Scheduling</p>
+<h2 class="h2">Downloads on your timetable</h2>
+<p class="lede">Large files do not have to compete with your video call.</p>
+<ul class="checks">
+<li>A <strong>daily download schedule</strong> with a start and an end time. At the end time everything pauses by itself</li>
+<li><strong>Start at a set time</strong> for a single download</li>
+<li>Downloads you paused yourself stay paused</li>
+<li>VELO must be open, and the computer awake, for downloads to run</li>
+</ul>
+</div>
+<div class="shot">
+<img src="assets/img/velo-schedule.webp" width="1042" height="451" loading="lazy" alt="The Download from a link box above the Download schedule card, set to start at 12:15 AM and end at 06:45 AM.">
+<p class="caption">Download from a link, and a daily download schedule. Click or tap to enlarge.</p>
+</div>
+</div>
+
+</div>
+</section>
+
+<section class="section section-alt" id="browser">
+<div class="container">
+<div class="section-head">
+<p class="eyebrow">Browser</p>
+<h2 class="h2">A browser first</h2>
+<p class="lede">VELO is not a downloader with a web view bolted on. It is a browser you can use for everything else too.</p>
+</div>
+<div class="grid-3">
+<div class="card"><h3 class="h3">Tabs</h3><p>Keep several pages open and switch between them. Detection follows the page you are looking at.</p></div>
+<div class="card"><h3 class="h3">Extra windows</h3><p>Open another window to keep a second task apart. Downloads from every window go to the same manager.</p></div>
+<div class="card"><h3 class="h3">Incognito window</h3><p>A private window for browsing you do not want kept in your history.</p></div>
+</div>
+</div>
+</section>
+
+<section class="section" id="extras">
+<div class="container">
+<div class="section-head">
+<p class="eyebrow">Extras</p>
+<h2 class="h2">The details that round it out</h2>
+</div>
+<div class="grid-3">
+<div class="feat"><h3 class="h3">History</h3><p>See what you browsed and downloaded earlier.</p></div>
+<div class="feat"><h3 class="h3">Settings</h3><p>Adjust how VELO looks and behaves from one settings area.</p></div>
+<div class="feat"><h3 class="h3">Optional Google sign-in</h3><p>Sign in with Google if you want to. VELO works without it.</p></div>
+<div class="feat"><h3 class="h3">Welcome window</h3><p>A short welcome on first start so you know where things are.</p></div>
+<div class="feat"><h3 class="h3">Full feature guide</h3><p>A complete guide to the app comes as a PDF.</p></div>
+<div class="feat"><h3 class="h3">Built for Windows</h3><p>Version 0.1.0 runs on 64-bit Windows 10 and 11.</p></div>
+</div>
+</div>
+</section>
+
+<section class="section band">
+<div class="container">
+<div class="split">
+<div class="stack">
+<h2 class="h2">Try VELO 0.1.0</h2>
+<p class="lede">It installs in a few clicks and you can remove it like any other Windows app.</p>
+</div>
+<div class="btn-row">
+<a class="btn btn-band" href="https://github.com/nisalya44/VELO_Downloader/releases/download/v0.1.0/VELO-Setup-0.1.0.exe">Download for Windows</a>
+<a class="btn btn-ghost-band" href="how-it-works.html">How it works</a>
+</div>
+</div>
+</div>
+</section>
+
+</main>
+
+<footer class="site-footer">
+<div class="container footer-grid">
+<div>
+<a class="brand" href="index.html"><img src="assets/logo.png" alt="" width="36" height="36"><span>VELO</span></a>
+<p>A web browser with a built-in download manager, for Windows 10 and 11 and for Android.</p>
+</div>
+<div>
+<h4>Product</h4>
+<ul><li><a href="downloader.html">Paste a link</a></li><li><a href="features.html">Features</a></li><li><a href="how-it-works.html">How it works</a></li><li><a href="compare.html">App vs website</a></li><li><a href="how-it-works.html#paste-link">Download from a link</a></li></ul>
+</div>
+<div>
+<h4>Get VELO</h4>
+<ul><li><a href="download.html">Download for Windows</a></li><li><a href="download.html#android">Download for Android</a></li><li><a href="changelog.html">Changelog</a></li><li><a href="https://github.com/nisalya44/VELO_Downloader/releases" target="_blank" rel="noopener">All releases</a></li></ul>
+</div>
+<div>
+<h4>Help</h4>
+<ul><li><a href="faq.html">FAQ</a></li><li><a href="https://github.com/nisalya44/VELO_Downloader/releases/tag/v0.1.0" target="_blank" rel="noopener">Release page</a></li></ul>
+</div>
+</div>
+<div class="container footer-base">
+<span>© 2026 VELO · Version 0.1.0 for Windows 10 and 11 (64-bit)</span>
+<span>Save only media you own or have permission to download.</span>
+</div>
+</footer>
+</body>
+</html>

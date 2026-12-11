@@ -1,0 +1,9 @@
+{
+  "name": "velo-online-downloader",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Serves the VELO website and the paste-a-link downloader API. No npm dependencies.",
+  "main": "server.js",
+  "scripts": { "start": "node server.js" },
+  "engines": { "node": ">=20" }
+}
